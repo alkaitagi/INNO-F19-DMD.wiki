@@ -2,7 +2,7 @@ Our system is designed for full data management of a hospital with special focus
 inpatient (ward) department. The system has several subsystems, each of which designated for
 its real-word counterpart.
 
-**Authentication **system through which users (patients, medical personnel and administrators)
+**Authentication** system through which users (patients, medical personnel and administrators)
 can log in or log on (with the help of an administrator). Depending on an account type provided
 of the system, patients can edit their basic info and view their appointments, doctors can view
 and edit appointments and as well as have access to medical history of each particular patient,
@@ -11,12 +11,12 @@ and administrators can manage personal and view other systems data.
 **Internal communication** system requires authentication and includes chat (patient-doctor,
 doctor-doctor), notice board (important announcements) and appointments view.
 
-**Treatment **is where the main interactions between patient and medical personnel happen,
+**Treatment** is where the main interactions between patient and medical personnel happen,
 stored, and subsequently are being compiled into patients’ medical history. The examples of
 records are prescriptions, medications given and reports from medical examinations which
 might include results of lab analysis.
 
-**Treatment **includes the whole **inpatient care** department management system. Patients under
+**Treatment** includes the whole **inpatient care** department management system. Patients under
 inpatient care has their whole treatment process information there (timespan during which they
 were under the ward, treatment plan, treatment result etc.).
 
