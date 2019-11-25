@@ -3,5 +3,4 @@
 2. [Entity-relationship model](github.com/alkaitagi/INNO-F19-DMD/wiki/ERModel)
 3. [Annotation](github.com/alkaitagi/INNO-F19-DMD/wiki/Annotation)
 4. Requirements
-
 1. 1. [General](github.com/alkaitagi/INNO-F19-DMD/wiki/General)  
