@@ -29,10 +29,10 @@ composing them into a single bill, and accepting various payment methods, such a
 card or even payments from insurance company
 
 Risk description:
-* **Critical** (C) It will break the main functionality of the system. The system cannot be used if this
+- **Critical** (C) It will break the main functionality of the system. The system cannot be used if this
 requirement is not implemented.
-* **High** (H) It will impact the main functionality of the system. Some function of the system could
+- **High** (H) It will impact the main functionality of the system. Some function of the system could
 be inaccessible, but the system can be generally used.
-* **Medium** (M) It will impact some system features, but not the main functionality. The system
+- **Medium** (M) It will impact some system features, but not the main functionality. The system
 can still be used with some limitations.
-* **Low** (L) The system can be used without limitation, but with some workarounds.
+- **Low** (L) The system can be used without limitation, but with some workarounds.
